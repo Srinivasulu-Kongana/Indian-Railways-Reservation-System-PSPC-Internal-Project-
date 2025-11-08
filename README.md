@@ -1,0 +1,2 @@
+# Indian-Railways-Reservation-System-PSPC-Internal-Project-
+This is Indian Railway Reservation System implemented in C language. The project is a simplified version of an Indian Railways booking platform, enabling users to manage, bookings &amp; cancel tickets, &amp;order food on a train. It demonstrates core C programming concepts such as structures, arrays, file handling, functions, and random number generation.
